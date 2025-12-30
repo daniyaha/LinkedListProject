@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1747302590 source:c:\users\asus\documents\c programming language\datastructureproject1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
